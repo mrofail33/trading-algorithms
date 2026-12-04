@@ -29,4 +29,4 @@ The [reconciliation directory](reconciliation) contains a Python standard-librar
 
 ## Provenance
 
-Original scripts were developed with AI assistance and recovered with the owner's authorization to publish on GitHub. The reconciliation expansion is a newly implemented version of the earlier resume concept; its original source was unavailable. No private trading records or credentials are included. No license has been selected.
+Original scripts were developed with AI assistance and recovered with the owner's authorization to publish on GitHub. The reconciliation tool was also built with AI assistance. No private trading records or credentials are included. No license has been selected.

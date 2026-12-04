@@ -1,6 +1,6 @@
 # Trade reconciliation and FIFO P&L prototype
 
-AI-assisted portfolio expansion for Michael Rofail. The earlier eight-execution project was described in the resume, but its original source was unavailable, so this is a fresh implementation of that concept.
+A Python tool that compares trade executions with clearing records, flags mismatches, and calculates first-in, first-out (FIFO) profit and loss. Built with AI assistance. All data is synthetic.
 
 ## Reproduce
 
@@ -28,9 +28,9 @@ FIFO supports long closes, short covers, partial closes, reversals, explicit con
 
 Tests include hand-calculated $98 net stock and $998 option round trips, fee proration, FIFO lot order, account/contract isolation, empty and invalid input, all comparison fields, tolerance boundaries, duplicate handling, deterministic planted discrepancies, and CSV/SQLite row counts.
 
-## Troubleshooting during expansion
+## Troubleshooting
 
-On Windows, the export cleanup test initially failed because a SQLite file remained open: a sqlite3 connection context manages transactions but does not close the connection. The correction uses contextlib.closing around both writer and reader while retaining transaction handling. The export and cleanup test then passed. This is project debugging, not a claimed live trading-platform incident.
+On Windows, the export cleanup test initially failed because a SQLite file remained open: a sqlite3 connection context manages transactions but does not close the connection. The correction uses contextlib.closing around both writer and reader while retaining transaction handling. The export and cleanup test then passed.
 
 ## Limits
 
